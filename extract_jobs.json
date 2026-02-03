@@ -1,0 +1,224 @@
+[
+  {
+    "summary": {
+      "job_cd": 10121,
+      "job_nm": "서버 개발자",
+      "aptit_name": "IT개발·데이터",
+      "work_summary": "서버 설계·개발·운영하며, API 설계, 데이터베이스 관리, 인프라 구축을 통해 안정적이고 확장 가능한 시스템을 구축합니다.",
+      "rel_job_nm": "백엔드 개발자, 웹 개발자, 클라우드 엔지니어, DevOps 엔지니어, 풀스택 개발자",
+      "abilities": ["수리·논리력", "문제해결능력", "협업능력"],
+      "departments": ["컴퓨터공학과", "소프트웨어공학과", "정보통신공학과"],
+      "certifications": ["정보처리기사", "AWS Certified Solutions Architect"]
+    },
+    "baseInfo": {
+      "job_cd": 10121,
+      "job_nm": "서버 개발자",
+      "seq": 1648,
+      "aptit_name": "IT개발·데이터",
+      "std_job_nm": "응용소프트웨어 개발자",
+      "std_job_cd": "2221",
+      "emp_job_nm": "백엔드/서버개발",
+      "emp_job_cd": "2221",
+      "rel_job_nm": "백엔드 개발자, 웹 개발자, 클라우드 엔지니어, DevOps 엔지니어, 풀스택 개발자",
+      "wage": "4612",
+      "wage_source": "서버 개발자의 관련 직업인 백엔드/서버개발의 평균연봉은 4612만원입니다. (자료: 사람인, 백엔드/서버개발(2024), 경력 0~15년 중앙값 평균)",
+      "satisfication": 72.5,
+      "satisfi_source": "서버 개발자의 일자리 증가 가능성, 발전가능성 및 고용안정에 대해 재직자가 느끼는 직업만족도는 72.5%입니다.",
+      "wlb": "보통",
+      "social": "보통이상",
+      "tag": "백엔드, 서버, API, Java, Spring, Python, Node.js, RDBMS, NoSQL, Redis, Docker, Kubernetes, AWS, MSA",
+      "views": 0,
+      "likes": 0,
+      "INTRST_JOB_YN": "N",
+      "edit_dt": "2026-02-03",
+      "reg_dt": "2026-02-03"
+    },
+    "workList": [
+      { "work": "비즈니스 로직과 데이터 처리를 담당하는 백엔드 시스템을 설계하고 개발합니다." },
+      { "work": "RESTful API 또는 GraphQL을 활용한 API 서버를 구축하고 문서화합니다." },
+      { "work": "RDBMS, NoSQL 등 데이터베이스를 설계하고 쿼리 최적화를 수행합니다." },
+      { "work": "대용량 트래픽 처리를 위한 성능 개선 및 확장성 있는 아키텍처를 구현합니다." },
+      { "work": "장애 대응, 모니터링, 로그 분석 등 서비스 운영 안정성을 확보합니다." },
+      { "work": "CI/CD 파이프라인 구축 및 컨테이너 기반 배포 환경을 관리합니다." }
+    ],
+    "interestList": [
+      { "interest": "안정적이고 확장 가능한 시스템 아키텍처 설계" },
+      { "interest": "대용량 트래픽 처리 및 성능 최적화" },
+      { "interest": "클라우드 인프라 및 DevOps 자동화" },
+      { "interest": "데이터베이스 설계 및 쿼리 튜닝" },
+      { "interest": "보안 및 인증 시스템 구축" }
+    ],
+    "aptitudeList": [
+      { "aptitude": "논리적 사고력과 문제 해결 능력" },
+      { "aptitude": "새로운 기술 학습에 대한 적극성" },
+      { "aptitude": "팀 협업 및 커뮤니케이션 능력" },
+      { "aptitude": "서비스 안정성에 대한 책임감" }
+    ],
+    "abilityList": [
+      { "SORT_ORDR": "01", "ability_name": "수리·논리력" },
+      { "SORT_ORDR": "02", "ability_name": "문제해결능력" },
+      { "SORT_ORDR": "03", "ability_name": "협동" },
+      { "SORT_ORDR": "04", "ability_name": "기술이해력" }
+    ],
+    "departList": [
+      { "SORT_ORDR": "01", "department": "컴퓨터공학과" },
+      { "SORT_ORDR": "02", "department": "소프트웨어공학과" },
+      { "SORT_ORDR": "03", "department": "정보통신공학과" },
+      { "SORT_ORDR": "04", "department": "전자공학과" }
+    ],
+    "certiList": [
+      { "SORT_ORDR": "01", "certi_nm": "정보처리기사" },
+      { "SORT_ORDR": "02", "certi_nm": "AWS Certified Solutions Architect - Associate" },
+      { "SORT_ORDR": "03", "certi_nm": "리눅스마스터" },
+      { "SORT_ORDR": "04", "certi_nm": "SQL 개발자(SQLD)" }
+    ],
+    "researchList": [],
+    "jobReadyList": {
+      "recruit": [
+        { "recruit": "IT 서비스 기업, 핀테크, 이커머스, 게임사, 스타트업, 대기업 IT 부서 등에서 백엔드/서버 개발자로 취업할 수 있습니다." },
+        { "recruit": "SI/SM 업체, 솔루션 개발 회사, 클라우드 서비스 기업 등에서도 수요가 높습니다." }
+      ],
+      "certificate": [
+        { "certificate": "정보처리기사, AWS Certified Solutions Architect, 리눅스마스터, SQLD 등의 자격증이 취업에 도움이 됩니다." }
+      ],
+      "training": [
+        { "training": "국비지원 부트캠프, 온라인 강의 플랫폼(인프런, 유데미, 패스트캠퍼스 등), 실무 프로젝트 경험을 통해 역량을 강화할 수 있습니다." },
+        { "training": "오픈소스 프로젝트 기여, 개인 포트폴리오 프로젝트 개발 등이 실무 능력 향상에 도움이 됩니다." }
+      ],
+      "curriculum": [
+        { "curriculum": "컴퓨터공학과, 소프트웨어공학과, 정보통신공학과 등 관련 학과 졸업이 유리합니다." },
+        { "curriculum": "비전공자도 부트캠프나 독학을 통해 실무 능력을 갖추면 취업이 가능합니다." },
+        { "curriculum": "자료구조, 알고리즘, 운영체제, 네트워크, 데이터베이스 등 컴퓨터 과학 기초 과목 이수가 중요합니다." }
+      ]
+    },
+    "jobRelOrgList": [],
+    "forecastList": [],
+    "performList": {
+      "environment": [
+        { "environment": "실내 사무실 근무", "inform": "주로 사무실에서 컴퓨터를 사용하여 개발 업무 수행", "importance": 90, "source": "[mock]" },
+        { "environment": "협업 중심 업무", "inform": "프론트엔드, 디자이너, 기획자 등 다양한 직군과 협업", "importance": 85, "source": "[mock]" }
+      ],
+      "perform": [
+        { "perform": "시스템 설계 및 개발", "inform": "요구사항 분석 후 백엔드 시스템 아키텍처 설계 및 구현", "importance": 95, "source": "[mock]" },
+        { "perform": "API 개발 및 문서화", "inform": "클라이언트-서버 통신을 위한 API 설계 및 개발", "importance": 90, "source": "[mock]" },
+        { "perform": "데이터베이스 설계 및 최적화", "inform": "효율적인 데이터 저장 및 조회를 위한 DB 설계", "importance": 85, "source": "[mock]" },
+        { "perform": "서비스 운영 및 모니터링", "inform": "장애 대응, 성능 개선, 로그 분석 등", "importance": 80, "source": "[mock]" }
+      ],
+      "knowledge": [
+        { "knowledge": "컴퓨터 공학", "inform": "자료구조, 알고리즘, 네트워크, 운영체제 등", "importance": 90, "source": "[mock]" },
+        { "knowledge": "프로그래밍 언어", "inform": "Java, Python, JavaScript 등 서버 개발 언어", "importance": 95, "source": "[mock]" },
+        { "knowledge": "데이터베이스", "inform": "SQL, NoSQL, 트랜잭션, 인덱싱 등", "importance": 85, "source": "[mock]" },
+        { "knowledge": "클라우드 및 인프라", "inform": "AWS, Docker, Kubernetes 등 인프라 지식", "importance": 75, "source": "[mock]" },
+        { "knowledge": "영어", "inform": "기술 문서 읽기, 오픈소스 활용", "importance": 70, "source": "[mock]" }
+      ]
+    },
+
+    "eduChart": [
+      { "label": "고졸 이하", "value": 8, "unit": "%", "source": "[mock]" },
+      { "label": "전문대", "value": 18, "unit": "%", "source": "[mock]" },
+      { "label": "대졸", "value": 62, "unit": "%", "source": "[mock]" },
+      { "label": "석사 이상", "value": 12, "unit": "%", "source": "[mock]" }
+    ],
+    "majorChart": [
+      { "label": "컴퓨터공학/소프트웨어", "value": 55, "unit": "%", "source": "[mock]" },
+      { "label": "정보통신", "value": 15, "unit": "%", "source": "[mock]" },
+      { "label": "전자/전기", "value": 10, "unit": "%", "source": "[mock]" },
+      { "label": "수학/통계", "value": 5, "unit": "%", "source": "[mock]" },
+      { "label": "기타", "value": 15, "unit": "%", "source": "[mock]" }
+    ],
+    "indicatorChart": [
+      { "key": "salary_median", "label": "연봉(중앙값)", "value": 4612, "unit": "만원", "source": "사람인(2024) - baseInfo.wage_source" },
+      { "key": "satisfaction", "label": "직업만족도", "value": 72.5, "unit": "%", "source": "직업만족도 - baseInfo.satisfi_source" },
+      { "key": "wlb_score", "label": "워라밸", "value": 60, "unit": "score/100", "source": "[mock]" },
+      { "key": "social_score", "label": "사회적 인식", "value": 70, "unit": "score/100", "source": "[mock]" }
+    ],
+
+    "relVideoList": [
+      {
+        "title": "[10분 테코톡] SpringBoot 알아보기",
+        "provider": "우아한테크코스(YouTube)",
+        "url": "https://www.youtube.com/watch?v=XRyt-2BOkAI",
+        "level": "입문",
+        "tags": ["Spring", "Spring Boot"]
+      },
+      {
+        "title": "[10분 테코톡] Spring vs Spring Boot",
+        "provider": "우아한테크코스(YouTube)",
+        "url": "https://www.youtube.com/watch?v=Y11h-NUmNXI",
+        "level": "입문",
+        "tags": ["Spring", "Spring Boot"]
+      },
+      {
+        "title": "초보를 위한 쿠버네티스 안내서(플레이리스트)",
+        "provider": "YouTube",
+        "url": "https://www.youtube.com/playlist?list=PLIUCBpK1dpsNf1m-2kiosmfn2nXfljQgb",
+        "level": "입문",
+        "tags": ["Kubernetes", "DevOps"]
+      },
+      {
+        "title": "Spring Boot Tutorial - freeCodeCamp(플레이리스트)",
+        "provider": "freeCodeCamp(YouTube)",
+        "url": "https://www.youtube.com/playlist?list=PLRujfXEG5VVNpHQ75D-kQSx_3yP-VafnT",
+        "level": "입문",
+        "tags": ["Spring Boot", "Java"]
+      }
+    ],
+
+    "relSolList": [
+      {
+        "title": "백엔드 개발자 로드맵(인프런)",
+        "provider": "인프런",
+        "type": "roadmap",
+        "url": "https://www.inflearn.com/roadmaps/3144",
+        "summary": "Spring/JPA/DB 접근 등 백엔드 학습 로드맵"
+      },
+      {
+        "title": "백엔드 개발 부트캠프 (w.남궁성) - 커널 아카데미",
+        "provider": "패스트캠퍼스",
+        "type": "bootcamp",
+        "url": "https://kernel.fastcampus.co.kr/180_backend",
+        "summary": "프로젝트 중심 오프라인 백엔드 부트캠프"
+      },
+      {
+        "title": "AWS Certified Solutions Architect - Associate 시험 대비(공식)",
+        "provider": "AWS Skill Builder",
+        "type": "cert_prep",
+        "url": "https://skillbuilder.aws/exam-prep/solutions-architect-associate",
+        "summary": "SAA-C03 시험 대비 학습 리소스"
+      },
+      {
+        "title": "Spring Boot 공식 문서(Documentation Overview)",
+        "provider": "Spring",
+        "type": "docs",
+        "url": "https://docs.spring.io/spring-boot/documentation.html",
+        "summary": "Spring Boot 레퍼런스/튜토리얼 진입점"
+      },
+      {
+        "title": "Spring 공식 Guides",
+        "provider": "Spring",
+        "type": "docs",
+        "url": "https://spring.io/guides",
+        "summary": "REST API, Security, Data Access 등 빠른 실습 가이드"
+      },
+      {
+        "title": "쿠버네티스 공식 문서(한국어)",
+        "provider": "Kubernetes",
+        "type": "docs",
+        "url": "https://kubernetes.io/ko/docs/home/",
+        "summary": "K8s 핵심 개념/구성/운영 문서(한글)"
+      }
+    ],
+
+    "relJinsolList": [
+      {
+        "title": "MDN - HTTP Overview",
+        "provider": "MDN Web Docs",
+        "type": "docs",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+        "summary": "API/웹 통신의 기본이 되는 HTTP 개요"
+      }
+    ],
+
+    "tagList": ["백엔드", "서버", "API", "Java", "Spring", "Python", "Node.js", "RDBMS", "NoSQL", "Docker", "Kubernetes", "AWS", "MSA", "REST API"]
+  }
+]
